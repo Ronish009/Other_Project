@@ -1,0 +1,2 @@
+public class ThreadConcept3 {
+}
